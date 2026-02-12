@@ -1,0 +1,1 @@
+import{Os as e,Vs as t,ga as n,ua as r}from"./main-4KnbMQ3y.js";var i=e();function a(){let e=(0,i.c)(3),a=n(),o=r(),s;return e[0]!==o||e[1]!==a.getRateLimitData?(s=a.getRateLimitData.queryOptions({convexSessionId:o}),e[0]=o,e[1]=a.getRateLimitData,e[2]=s):s=e[2],t(s)}export{a as t};

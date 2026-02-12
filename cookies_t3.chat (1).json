@@ -1,0 +1,60 @@
+{
+  "exportedAt": "2026-02-12T21:50:54.337Z",
+  "scope": "current-site",
+  "url": "https://t3.chat/",
+  "hostname": "t3.chat",
+  "cookieCount": 4,
+  "cookies": [
+    {
+      "domain": "t3.chat",
+      "expirationDate": 1805492195.633506,
+      "hostOnly": true,
+      "httpOnly": false,
+      "name": "convex-session-id",
+      "path": "/",
+      "sameSite": "unspecified",
+      "secure": false,
+      "session": false,
+      "storeId": "0",
+      "value": "842a6f1c-9d5b-4b0a-8d69-52719c4c4ee5"
+    },
+    {
+      "domain": "t3.chat",
+      "hostOnly": true,
+      "httpOnly": true,
+      "name": "__vdpl",
+      "path": "/",
+      "sameSite": "strict",
+      "secure": true,
+      "session": true,
+      "storeId": "0",
+      "value": "dpl_8YDRXmZ6UgLWJuKDfrccmTY33LhV"
+    },
+    {
+      "domain": "t3.chat",
+      "expirationDate": 1805493008.546125,
+      "hostOnly": true,
+      "httpOnly": true,
+      "name": "wos-session",
+      "path": "/",
+      "sameSite": "lax",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "Fe26.2*1*6c01db0630864b084eb17449682616b1a88af436a93cb17ef68aad31d1b7f4f4*cJqxBUcR006EO7hcdVQ97w*6AFIb1KoVDKed15IXY-Td1I3SeG6ECky-OPCTqJybP8QJjzEBMZsywZ7hkRlOTcmNUs5qWUQaz-hZ_oH85qKWRjG2cf5WMPfJhGGwR9VWrduabhFSIZBcSm5-XLvEIfJXkJwoESAFNdUA4YWTR8JRd_ERP_zy8wru5zbc-zqZ-wK8DImnivaC9Xcew674My_kloaNb91uKzgR1N6dDR1yl5Z9TPFeL5zyG6vVnwo56yt9rRZYhokt7Fn4MBGuNRfxmPPQBtL2faQJGKCtSqXd3n3A3AmM1rpwWmvU_Ngt-zWYzxhsxynUzg545tgpilEyMcxMXkiMyfW-5f0drbMJPodfUWGqc6AmpImCzRQWA5bSptNwIqQzgNqIBsFfh44YLleOWcFnf-Pad8aHIdf1vaq8f0ZhlmgX6g21v_yPJ8c3Icqo0WQfHJsVMiT8KUwiitQJNqGzuO4SM3wOuCKNMNdLyHAo8yDgDtK0eZkKnEbyNCaae9XrgX-H5MCaFQhDM6H7C5XAKoZdT4frYESTP5F9m-oGdtl5fra8LtN-Us7MV6FdabwVpBu9E6YncT40tF3ehSF1FtxA-najr_EfnSn5-hIpdEi9cWEybmjFx4FWRNYemmuYuo3o8T70OKDtPQYeFzUU5kYNKCYZKkUFS-iyJeQinhQv6EO55CidLsTvirRZe9PojNwULfYEX9AnmR-uDPEx4lVLJb0Lw4OXVLXsIy_AbE51MabXVSOcWJH_i6XGNcStm_TRyyGOnfZ6vRtRFD4N_YrH0yKdilj4UJ0Fre0UVVP7yCOXBp92LJuVX-cxVc2NMDZxEena6gZihUAkvnKBE7KiCRV6TFotLIqxxvQtEoErtgzIVfHZuPNbW7sY7IAyMhF2whQROwL7bzWsJ3a82Q8Rh5B2VGc-6_6_-kglLIIMdH2HzeV-RyzxQtMU1mx79TKMokZ3M_t-l5mqtozI3f9IIMZHZheEkPRckLdD6kK9PP1tDSU5Xt48tP_mDSzZJD0Hn494iybH8E4JwMPdra1CTYr4FV841zihv7xjY1sNbd8TJngl4b_BfeLYLG7T9egttO5jc_GXnh0IxBD0K4qTpDL1iXXIoPcDJ_OqcZdQOCm8R5ROswVxuWNL6GvdbMvXVSeSOKV4C7A_aImeIoJr3-sZQVA-exsAU2Gh9g7jkByIobnHfhi9TtG2NlhKQiO-Lu91a5OqkqcwEbN-WgQ5fPw7uKgQHj5PiPJYzzM5Ki2lMrv4kjDIfEuizv6oeACOSXowm5p2KCMPzMrffLGU7BT9YAG9mU64Bv4ZvbRuqjb2qqaq8-bg5A3rgoLc29adIwyvD8IfXpqI9jYxZP0wxb5bBl8TvTcm4avjwIBRzTrnUqS3xOzv4SwJhHWMU7oye5G7rZHerqvczseeMPHsmE8xCUVZKA3W-RR4AjoHEymE1G66gUSnQm23I1iUzxFwouQLsDIHgqKXMnbXtBF6DrUCSNaSiSGSzVYXXmxsCsC45U-UN1Wr7i0SVslRRT0717nv0j3HMDlyoXm1qHWsRAKgfxbp8ITQ6RmyhlcO7fIF1RHTwv6PolFmXuB-xABPpRSB12DzzX1knvGqWPf-TzLyYj8RkIStB7TK2k36EgC5zHaVhw409V1LM8xD3JjKwAzqte4noFCxidxqgCv5ZaDhP61q1bxccyLTtfiP1kyuxTKayFVlaPVV6mdnbq7j48bP36MxY_alfmFv4UidnzCgOZSjh7-fkp8puZxcCZT8yh8sX1S9I4_wfwh61Sr7XcuvsVpoqlifs29DRGtwFCcMEnbyZzdR-p7KMkwWU8qHyTIc4lAnYbrScjTP6L6ObmCR3o0UqG_YHHLT_5KUlNcirl5Mng7YNGSiKNnW4CRs4rgFpg2jSv-GuS4iRikaAsVHE9f_mo0YMivI7K3RK0oh8WfkuEWQRtbEVUwe1TByoW41gcalyK_bT_ggcJwNQzx8IIx5CwwGHU3nFo2T_kqZ8kvbQ-YZG5-yo88GB5bEQyFaNhLg8zkTYMac9uznNkSn4p7mchDyBmxOoDvOZJcmbHBNg**cc4a5a8af30422836b82dfb76dfef106019b5fa24959a04d03725f2685ab915d*yJFL9AYYKFst7hELWLQeXQJ6I-KeQ64JkdzvaUGAqqU~2"
+    },
+    {
+      "domain": ".t3.chat",
+      "expirationDate": 1802469035,
+      "hostOnly": false,
+      "httpOnly": false,
+      "name": "ph_phc_St8GLxd9HHhrWYzmDb12BLIKgtJ7SReL74DvOClrQ0U_posthog",
+      "path": "/",
+      "sameSite": "lax",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "%7B%22distinct_id%22%3A%22google%3A110397732631316760210%22%2C%22%24sesid%22%3A%5B1770933035248%2C%22019c53c8-d0b7-74c0-a48f-c75d2a15816b%22%2C1770932195511%5D%2C%22%24epp%22%3Atrue%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Ft3.chat%2Fauth%2Flogin%3FreturnPathname%3D%252F%22%7D%7D"
+    }
+  ]
+}

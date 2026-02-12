@@ -1,0 +1,1 @@
+function e(e){return e?.status===`active`||e?.status===`trialing`}function t(t){return!!t&&t.status!==`none`&&!e(t)}export{t as n,e as t};
